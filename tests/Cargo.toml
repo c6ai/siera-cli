@@ -11,7 +11,7 @@ serde = { version = "1.0.130", features = ["derive"] }
 serde_json = "1.0.94"
 siera-agent = { path = "../crates/agent", version = "0.*" }
 speculoos = "0.11.0"
-tokio = { version = "1.26.0", features = ["macros", "rt"] }
+tokio = { version = "1.38.2", features = ["macros", "rt"] }
 
 [[test]]
 name = "end-to-end-tests"
